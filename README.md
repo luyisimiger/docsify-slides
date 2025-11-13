@@ -1,4 +1,5 @@
-# docsify-slides
+# docsify-slides-multiple-layout
+> This is a fork of [docsify-slides](https://github.com/shawntabrizi/docsify-slides)
 
 A plugin for [`docsify`](https://docsify.js.org/) that allows you to write documentation which acts like a slideshow.
 
@@ -7,47 +8,46 @@ A plugin for [`docsify`](https://docsify.js.org/) that allows you to write docum
 Simply include the plugin with your `docsify` project:
 
 ```html
-<script src="//unpkg.com/docsify-slides/dist/docsify-slides.min.js"></script>
-```
-
-> **NOTE:** This plugin works best in combination with [`docsify-pagination`](https://github.com/imyelo/docsify-pagination) plugin.
-> Be sure to also enable this plugin on your docsify site for the full experience.
-
-### Default Closed Sidebar
-
-If you would like to have the docsify sidebar hidden by default, simply add the `class="close"` to your main `body` tag in your `index.html`.
-
-```html
-<body class="close">...</body>
+<script src="//unpkg.com/docsify-slides-multiple-layout/dist/docsify-slides.min.js"></script>
 ```
 
 ## What is it?
 
-This is a simple plugin which gives you a flexible two-column layout via a custom markdown syntax.
+This is a simple plugin which gives you a flexible two-column multiple layout via a custom markdown syntax.
 
-Just add:
+Just add several:
 
 ```html
+paragraph
+
+<!-- slide:start -->
+    left content
 <!-- slide:break -->
+    right content
+<!-- slide:end -->
+
+paragraph
 ```
 
 or
 
 ```html
+paragraph
+
+<!-- slide:start -->
+    left content
 <!-- slide:break-# -->
+    right content
+<!-- slide:end -->
+
+paragraph
 ```
 
 where `#` is the percent of the total width you want the left side of the slide to be. (i.e. `<!-- slide:break-60 -->`)
 
-Check out the [example](https://shawntabrizi.github.io/docsify-slides).
+Check out the [example](https://luyisimiger.github.io/docsify-slides).
 
 ### Features
 
-1. Responsive two column layout for your markdown pages.
-2. Reduced margins and spacing to maximize presentation real estate.
-3. Closed sidebar behavior is [fixed on mobile screens](https://github.com/docsifyjs/docsify/issues/442).
-
-If you enable [`docsify-pagination`](https://github.com/imyelo/docsify-pagination):
-
-4. Navigate between pages with `<-` and `->` keys.
-5. [`docsify-pagination`](https://github.com/imyelo/docsify-pagination) acts as a sticky footer, so it is always visible on screen.
+1. Responsive multiple two column layout for your markdown pages.
+2. [Other features](https://shawntabrizi.github.io/docsify-slides/#/?id=features)
